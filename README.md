@@ -50,7 +50,7 @@ await processBatch(
 - **Error messages**: Truncated to 1,000 UTF-16 code units.
 - **Dependencies**: Zero runtime dependencies; expects a `Db` interface compatible with `node-postgres`.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Existing solutions like `pg-boss` or `graphile-worker` are often heavy; this library provides a minimal, auditable core with exact SQL that is easier to inspect and maintain for specific needs.
 
